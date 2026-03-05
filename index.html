@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!-- Tells the browser this is an HTML5 document -->
+
+<html>
+
+<head>
+<!-- The head contains information about the page -->
+
+<title>My Portfolio Site</title>
+<!-- Title shown in the browser tab -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- Connects your CSS file to this HTML page -->
+
+</head>
+
+
+<body>
+<!-- All visible content must be inside body -->
+
+<!-- HERO / INTRO SECTION -->
+<header class="hero" id="hero">
+
+<!-- Glow element for cursor hover effect -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Your name -->
+<h1>Vansh Sharma</h1>
+
+<!-- Your role -->
+<p class="role">Backend Developer</p>
+
+<!-- Social media buttons -->
+<div class="social-links">
+
+<a href="https://instagram.com/vanshsharma___08">Instagram</a>
+<a href="https://linkedin.com/in/vansh-sharma-a6b081330">LinkedIn</a>
+<a href="https://github.com/vanshsharma-08">GitHub</a>
+
+</div>
+
+</header>
+
+
+<!-- ABOUT SECTION -->
+<section>
+
+<h2>About</h2>
+
+<p>
+Computer Science student focused on backend development.
+I enjoy building software tools, APIs, and automation systems
+that solve real-world problems.
+</p>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+<section>
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<span>Java</span>
+<span>Spring Boot</span>
+<span>HTML</span>
+<span>CSS</span>
+<span>Python</span>
+<span>Django</span>
+
+</div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+<section>
+
+<h2>Projects</h2>
+
+<h3>Log Inspector API</h3>
+
+<p>
+Log Inspector API is a backend service that parses and analyzes
+application logs to detect errors, warnings, and system events.
+</p>
+
+
+<h3>Blog App</h3>
+
+<p>
+Developed a simple blog web application using Django that allows
+users to create and view posts.
+</p>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section>
+
+<h2>Contact</h2>
+
+<p>Email: vanshsharma6498@gmail.com</p>
+<p>Contact: +91 9596429162</p>
+
+</section>
+
+<script>
+
+const hero = document.getElementById("hero");
+const glow = document.getElementById("cursorGlow");
+
+hero.addEventListener("mousemove",(e)=>{
+
+const rect = hero.getBoundingClientRect();
+
+const x = e.clientX - rect.left;
+const y = e.clientY - rect.top;
+
+glow.style.left = x + "px";
+glow.style.top = y + "px";
+
+});
+
+</script>
+</body>
+
+</html>
